@@ -2,7 +2,7 @@
 title: 'Filling the legitimacy void: The value of sustainability orientation across investor segments in venture financing'
 collection: wp
 date: 2026-08-25
-external_url: ''
+external_url: 'https://doi.org/10.1016/j.jbusvent.2026.106641'
 excerpt: ''
 venue: ''
 paperurl: ''
